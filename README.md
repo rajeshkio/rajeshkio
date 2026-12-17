@@ -20,7 +20,7 @@ Most of my day involves:
 I write about problems I've solved. Maybe it'll help someone else who's stuck with the same issue.
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Triage a Critical Go CVE in a Container Image with govulncheck, Trivy and NeuVector](https://medium.com/@rk90229/how-to-triage-a-critical-go-cve-in-a-container-image-with-govulncheck-trivy-and-neuvector-fa3fb803f16a?source=rss-65fba88b5e52------2)
+- [How to Triage a Critical Go CVE in a Container Image with govulncheck, Trivy and NeuVector](https://systemweakness.com/how-to-triage-a-critical-go-cve-in-a-container-image-with-govulncheck-trivy-and-neuvector-fa3fb803f16a?source=rss-65fba88b5e52------2)
 - [Setting Up an Isolated PXE Network in My Homelab: VLANs, dnsmasq, and nftables](https://medium.com/@rk90229/setting-up-an-isolated-pxe-network-in-my-homelab-vlans-dnsmasq-and-nftables-f80805ab804d?source=rss-65fba88b5e52------2)
 - [How to Auto Scale EC2 Instances Based on Memory Usage with the CloudWatch Agent and an Auto Scaling…](https://medium.com/@rk90229/how-to-auto-scale-ec2-instances-based-on-memory-usage-with-the-cloudwatch-agent-and-an-auto-scaling-8eabcee693ab?source=rss-65fba88b5e52------2)
 - [A Practical Guide to Debugging High System CPU in a Python Server](https://medium.com/@rk90229/before-you-trust-ai-generated-code-measure-it-a-debugging-story-51e919abdae9?source=rss-65fba88b5e52------2)
